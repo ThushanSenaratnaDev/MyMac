@@ -2,3 +2,5 @@ psutil
 requests
 pandas
 streamlit
+pyobjc
+smmap
